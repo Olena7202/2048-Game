@@ -1,4 +1,20 @@
-# Base layout template with Gulp, SCSS and Stylelint
-1. Create a repo using this template
-1. Replace `<your_account>` and `<repo_name>` with your Github username and the new repo name
-    - [DEMO LINK](https://<your_account>.github.io/<repo_name>/)
+# 2048 Game
+
+A classic 2048 puzzle game built with JavaScript.
+Combine tiles to reach the 2048 tile!
+
+## 🔗 Live Demo
+[DEMO LINK](https://Olena7202.github.io/2048-game/)
+
+## 🛠 Technologies used
+- HTML
+- SCSS
+- JavaScript
+
+## 🚀 Run locally
+
+```bash
+git clone https://github.com/Olena7202/2048-game.git
+cd 2048-game
+npm install
+npm start
